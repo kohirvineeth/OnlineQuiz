@@ -1,0 +1,267 @@
+14:41:14,505  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+14:41:27,062  INFO UserLoginSignup:39 - Enter your email :
+14:41:44,566  INFO UserLoginSignup:42 - Enter your password :
+14:41:51,752  INFO UserLoginSignup:46 - Bad credentials
+14:56:27,292  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+14:57:05,717  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+14:57:31,938  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+14:57:40,400  INFO UserLoginSignup:59 - Enter Username , UserEmail , userAddress ,userMobile ,Password
+14:58:22,524  INFO UserLoginSignup:66 - Choose your role
+ 1. student
+2. Faculty
+14:58:42,607  INFO UserLoginSignup:72 - Signup Successfull
+14:58:42,608  INFO UserLoginSignup:74 - Enter your email :
+14:59:03,304  INFO UserLoginSignup:77 - Enter your password :
+14:59:09,448  INFO UserLoginSignup:81 - Bad credentials
+15:07:55,446  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+15:08:01,069  INFO UserLoginSignup:39 - Enter your email :
+15:08:10,616  INFO UserLoginSignup:42 - Enter your password :
+15:08:19,952  INFO UserLoginSignup:48 - Student Login successfull
+15:08:19,965  INFO UserLoginSignup:32 - 1. Update your details
+15:08:19,967  INFO UserLoginSignup:33 - 2. Delete your account
+15:08:19,980  INFO UserLoginSignup:34 - 3. View your details
+15:08:19,985  INFO UserLoginSignup:35 - 4. Take Quiz
+15:08:19,992  INFO UserLoginSignup:36 - 0. Logout 
+15:08:19,998  INFO UserLoginSignup:38 - Enter your choice
+15:09:11,036  INFO UserLoginSignup:82 - Enter UserId
+15:12:17,245  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+15:12:24,917  INFO UserLoginSignup:39 - Enter your email :
+15:12:32,363  INFO UserLoginSignup:42 - Enter your password :
+15:12:39,137  INFO UserLoginSignup:48 - Student Login successfull
+15:12:39,144  INFO UserLoginSignup:32 - 1. Update your details
+15:12:39,162  INFO UserLoginSignup:33 - 2. Delete your account
+15:12:39,174  INFO UserLoginSignup:34 - 3. View your details
+15:12:39,179  INFO UserLoginSignup:35 - 4. Take Quiz
+15:12:39,185  INFO UserLoginSignup:36 - 0. Logout 
+15:12:39,204  INFO UserLoginSignup:38 - Enter your choice
+15:12:42,142  INFO UserLoginSignup:82 - Enter UserId
+15:12:42,333  INFO UserLoginSignup:85 - UserId=1
+15:12:42,334  INFO UserLoginSignup:86 - UserName=vineeth
+15:12:42,334  INFO UserLoginSignup:87 - UserEmail=vineeth@gmail.com
+15:12:42,358  INFO UserLoginSignup:88 - UserAddress=kandi
+UserMobile=9160472414
+UserRoleId=1
+UserPassword=vineeth@924
+15:12:42,359  INFO UserLoginSignup:32 - 1. Update your details
+15:12:42,362  INFO UserLoginSignup:33 - 2. Delete your account
+15:12:42,363  INFO UserLoginSignup:34 - 3. View your details
+15:12:42,367  INFO UserLoginSignup:35 - 4. Take Quiz
+15:12:42,374  INFO UserLoginSignup:36 - 0. Logout 
+15:12:42,374  INFO UserLoginSignup:38 - Enter your choice
+15:55:36,129  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+15:55:46,473  INFO UserLoginSignup:59 - Enter Username , UserEmail , userAddress ,userMobile ,Password
+15:56:57,047  INFO UserLoginSignup:66 - Choose your role
+ 1. student
+2. Faculty
+15:57:02,921  INFO UserLoginSignup:72 - Signup Successfull
+15:57:02,923  INFO UserLoginSignup:74 - Enter your email :
+15:57:21,295  INFO UserLoginSignup:77 - Enter your password :
+15:57:26,733  INFO UserLoginSignup:86 - Faculty Login successfull
+15:57:26,756  INFO UserLoginSignup:43 - 1. Update your details
+15:57:26,873  INFO UserLoginSignup:44 - 2. Delete your account
+15:57:26,900  INFO UserLoginSignup:45 - 3. View your details
+15:57:26,906  INFO UserLoginSignup:46 - 4. create Quiz
+15:57:26,911  INFO UserLoginSignup:47 - 5. Delete Quiz
+15:57:26,919  INFO UserLoginSignup:48 - 6. Update Quiz
+15:57:26,924  INFO UserLoginSignup:49 - 7. view all your created quizes
+15:57:26,929  INFO UserLoginSignup:50 - 0. Logout 
+15:57:26,938  INFO UserLoginSignup:52 - Enter your choice
+15:57:43,598  INFO UserLoginSignup:97 - UserId=2
+15:57:43,604  INFO UserLoginSignup:98 - UserName=anusha
+15:57:43,606  INFO UserLoginSignup:99 - UserEmail=anusha@gmail.com
+15:57:43,631  INFO UserLoginSignup:100 - UserAddress=hyderabad
+UserMobile=9100531261
+UserRoleId=2
+UserPassword=anusha@924
+15:57:43,645  INFO UserLoginSignup:43 - 1. Update your details
+15:57:43,650  INFO UserLoginSignup:44 - 2. Delete your account
+15:57:43,654  INFO UserLoginSignup:45 - 3. View your details
+15:57:43,655  INFO UserLoginSignup:46 - 4. create Quiz
+15:57:43,658  INFO UserLoginSignup:47 - 5. Delete Quiz
+15:57:43,660  INFO UserLoginSignup:48 - 6. Update Quiz
+15:57:43,661  INFO UserLoginSignup:49 - 7. view all your created quizes
+15:57:43,672  INFO UserLoginSignup:50 - 0. Logout 
+15:57:43,674  INFO UserLoginSignup:52 - Enter your choice
+15:58:00,890  INFO UserLoginSignup:106 - Enter your quiz name
+16:00:52,485  INFO UserLoginSignup:113 - Quiz created
+your generated quiz id : 1
+16:00:52,555  INFO UserLoginSignup:29 - Eneter number of Questions :
+16:02:21,531  INFO UserLoginSignup:36 - Enter your 1 question
+16:02:39,484  INFO UserLoginSignup:39 - Enter option1 : 
+16:02:53,175  INFO UserLoginSignup:41 - Enter option2 : 
+16:03:15,603  INFO UserLoginSignup:43 - Enter option3 : 
+16:03:26,155  INFO UserLoginSignup:45 - Enter option4 : 
+16:03:38,723  INFO UserLoginSignup:47 - Enter answer : 
+16:04:19,838  INFO UserLoginSignup:49 - 1What is the capital of India?MumbaiDelhiKolkataChennaiDelhi
+16:04:19,974  INFO UserLoginSignup:53 - updated your information!
+16:04:19,974  INFO UserLoginSignup:36 - Enter your 2 question
+16:05:10,617  INFO UserLoginSignup:39 - Enter option1 : 
+16:05:21,698  INFO UserLoginSignup:41 - Enter option2 : 
+16:05:31,245  INFO UserLoginSignup:43 - Enter option3 : 
+16:05:40,113  INFO UserLoginSignup:45 - Enter option4 : 
+16:05:48,553  INFO UserLoginSignup:47 - Enter answer : 
+16:06:05,239  INFO UserLoginSignup:49 - 1Which language is used for Android development?SwiftKotlinRubyGoKotlin
+16:06:05,319  INFO UserLoginSignup:53 - updated your information!
+16:06:05,319  INFO UserLoginSignup:36 - Enter your 3 question
+16:06:40,042  INFO UserLoginSignup:39 - Enter option1 : 
+16:06:56,937  INFO UserLoginSignup:41 - Enter option2 : 
+16:07:07,671  INFO UserLoginSignup:43 - Enter option3 : 
+16:07:20,197  INFO UserLoginSignup:45 - Enter option4 : 
+16:07:28,557  INFO UserLoginSignup:47 - Enter answer : 
+16:08:22,816  INFO UserLoginSignup:49 - 1Which company developed Java?MicrosoftAppleSun MicrosystemsGoogleSun Microsystems
+16:08:22,888  INFO UserLoginSignup:53 - updated your information!
+16:08:22,891  INFO UserLoginSignup:36 - Enter your 4 question
+16:08:40,945  INFO UserLoginSignup:39 - Enter option1 : 
+16:08:49,204  INFO UserLoginSignup:41 - Enter option2 : 
+16:08:59,894  INFO UserLoginSignup:43 - Enter option3 : 
+16:09:07,950  INFO UserLoginSignup:45 - Enter option4 : 
+16:09:15,851  INFO UserLoginSignup:47 - Enter answer : 
+16:09:22,959  INFO UserLoginSignup:49 - 1Which gas do humans breathe in?OxygenCarbon DioxideNitrogenHydrogenOxygen
+16:09:23,019  INFO UserLoginSignup:53 - updated your information!
+16:09:23,020  INFO UserLoginSignup:36 - Enter your 5 question
+16:09:50,225  INFO UserLoginSignup:39 - Enter option1 : 
+16:09:58,597  INFO UserLoginSignup:41 - Enter option2 : 
+16:10:05,744  INFO UserLoginSignup:43 - Enter option3 : 
+16:10:18,870  INFO UserLoginSignup:45 - Enter option4 : 
+16:10:27,339  INFO UserLoginSignup:47 - Enter answer : 
+16:10:34,344  INFO UserLoginSignup:49 - 1Who invented the telephone?NewtonEdisonAlexander Graham BellTeslaAlexander Graham Bell
+16:10:34,419  INFO UserLoginSignup:53 - updated your information!
+16:10:34,419  INFO UserLoginSignup:43 - 1. Update your details
+16:10:34,421  INFO UserLoginSignup:44 - 2. Delete your account
+16:10:34,422  INFO UserLoginSignup:45 - 3. View your details
+16:10:34,422  INFO UserLoginSignup:46 - 4. create Quiz
+16:10:34,422  INFO UserLoginSignup:47 - 5. Delete Quiz
+16:10:34,422  INFO UserLoginSignup:48 - 6. Update Quiz
+16:10:34,427  INFO UserLoginSignup:49 - 7. view all your created quizes
+16:10:34,432  INFO UserLoginSignup:50 - 0. Logout 
+16:10:34,433  INFO UserLoginSignup:52 - Enter your choice
+16:10:49,140  INFO UserLoginSignup:139 - 1	captail	2
+16:10:49,140  INFO UserLoginSignup:43 - 1. Update your details
+16:10:49,140  INFO UserLoginSignup:44 - 2. Delete your account
+16:10:49,141  INFO UserLoginSignup:45 - 3. View your details
+16:10:49,141  INFO UserLoginSignup:46 - 4. create Quiz
+16:10:49,141  INFO UserLoginSignup:47 - 5. Delete Quiz
+16:10:49,142  INFO UserLoginSignup:48 - 6. Update Quiz
+16:10:49,142  INFO UserLoginSignup:49 - 7. view all your created quizes
+16:10:49,142  INFO UserLoginSignup:50 - 0. Logout 
+16:10:49,142  INFO UserLoginSignup:52 - Enter your choice
+16:11:20,543  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:11:34,063  INFO UserLoginSignup:39 - Enter your email :
+16:11:37,208  INFO UserLoginSignup:42 - Enter your password :
+16:11:46,243  INFO UserLoginSignup:46 - Bad credentials
+16:12:38,915  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:12:43,005  INFO UserLoginSignup:39 - Enter your email :
+16:12:51,073  INFO UserLoginSignup:42 - Enter your password :
+16:12:56,464  INFO UserLoginSignup:46 - Bad credentials
+16:13:06,752  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:13:10,513  INFO UserLoginSignup:39 - Enter your email :
+16:13:18,157  INFO UserLoginSignup:42 - Enter your password :
+16:13:24,612  INFO UserLoginSignup:48 - Student Login successfull
+16:13:24,620  INFO UserLoginSignup:32 - 1. Update your details
+16:13:24,628  INFO UserLoginSignup:33 - 2. Delete your account
+16:13:24,637  INFO UserLoginSignup:34 - 3. View your details
+16:13:24,645  INFO UserLoginSignup:35 - 4. Take Quiz
+16:13:24,649  INFO UserLoginSignup:36 - 0. Logout 
+16:13:24,654  INFO UserLoginSignup:38 - Enter your choice
+16:13:28,930  INFO UserLoginSignup:97 - Enter your quiz Id given by faculty :
+16:13:34,697  INFO UserLoginSignup:36 - What is the capital of India?	Id :1
+16:13:34,698  INFO UserLoginSignup:37 - 1.Mumbai
+16:13:34,698  INFO UserLoginSignup:38 - 2.Delhi
+16:13:34,698  INFO UserLoginSignup:39 - 3.Kolkata
+16:13:34,699  INFO UserLoginSignup:40 - 4.Chennai
+16:13:34,699  INFO UserLoginSignup:42 - Enter your option
+16:15:16,152  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:15:22,203  INFO UserLoginSignup:39 - Enter your email :
+16:15:29,053  INFO UserLoginSignup:42 - Enter your password :
+16:15:36,065  INFO UserLoginSignup:48 - Student Login successfull
+16:15:36,073  INFO UserLoginSignup:32 - 1. Update your details
+16:15:36,232  INFO UserLoginSignup:33 - 2. Delete your account
+16:15:36,242  INFO UserLoginSignup:34 - 3. View your details
+16:15:36,247  INFO UserLoginSignup:35 - 4. Take Quiz
+16:15:36,261  INFO UserLoginSignup:36 - 0. Logout 
+16:15:36,268  INFO UserLoginSignup:38 - Enter your choice
+16:15:38,109  INFO UserLoginSignup:97 - Enter your quiz Id given by faculty :
+16:15:41,794  INFO UserLoginSignup:36 - What is the capital of India?	Id :1
+16:15:41,794  INFO UserLoginSignup:37 - 1.Mumbai
+16:15:41,795  INFO UserLoginSignup:38 - 2.Delhi
+16:15:41,799  INFO UserLoginSignup:39 - 3.Kolkata
+16:15:41,800  INFO UserLoginSignup:40 - 4.Chennai
+16:15:41,801  INFO UserLoginSignup:42 - Enter your option
+16:19:29,432  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:19:47,312  INFO UserLoginSignup:39 - Enter your email :
+16:19:55,707  INFO UserLoginSignup:42 - Enter your password :
+16:20:04,016  INFO UserLoginSignup:48 - Student Login successfull
+16:20:04,024  INFO UserLoginSignup:32 - 1. Update your details
+16:20:04,029  INFO UserLoginSignup:33 - 2. Delete your account
+16:20:04,039  INFO UserLoginSignup:34 - 3. View your details
+16:20:04,044  INFO UserLoginSignup:35 - 4. Take Quiz
+16:20:04,049  INFO UserLoginSignup:36 - 0. Logout 
+16:20:04,055  INFO UserLoginSignup:38 - Enter your choice
+16:20:08,397  INFO UserLoginSignup:97 - Enter your quiz Id given by faculty :
+16:20:12,791  INFO UserLoginSignup:36 - What is the capital of India?	Id :1
+16:20:12,791  INFO UserLoginSignup:37 - 1.Mumbai
+16:20:12,792  INFO UserLoginSignup:38 - 2.Delhi
+16:20:12,793  INFO UserLoginSignup:39 - 3.Kolkata
+16:20:12,793  INFO UserLoginSignup:40 - 4.Chennai
+16:20:12,794  INFO UserLoginSignup:42 - Enter your option
+16:30:20,603  INFO UserLoginSignup:22 - 1.Login
+2.Signup 
+16:30:23,263  INFO UserLoginSignup:39 - Enter your email :
+16:30:29,876  INFO UserLoginSignup:42 - Enter your password :
+16:30:37,986  INFO UserLoginSignup:48 - Student Login successfull
+16:30:37,994  INFO UserLoginSignup:32 - 1. Update your details
+16:30:38,001  INFO UserLoginSignup:33 - 2. Delete your account
+16:30:38,035  INFO UserLoginSignup:34 - 3. View your details
+16:30:38,040  INFO UserLoginSignup:35 - 4. Take Quiz
+16:30:38,052  INFO UserLoginSignup:36 - 0. Logout 
+16:30:38,059  INFO UserLoginSignup:38 - Enter your choice
+16:30:40,065  INFO UserLoginSignup:97 - Enter your quiz Id given by faculty :
+16:30:41,524  INFO UserLoginSignup:36 - What is the capital of India?	Id :1
+16:30:41,525  INFO UserLoginSignup:37 - 1.Mumbai
+16:30:41,529  INFO UserLoginSignup:38 - 2.Delhi
+16:30:41,529  INFO UserLoginSignup:39 - 3.Kolkata
+16:30:41,530  INFO UserLoginSignup:40 - 4.Chennai
+16:30:41,530  INFO UserLoginSignup:42 - Enter your Answer
+16:30:47,408  INFO UserLoginSignup:36 - Which language is used for Android development?	Id :1
+16:30:47,409  INFO UserLoginSignup:37 - 1.Swift
+16:30:47,414  INFO UserLoginSignup:38 - 2.Kotlin
+16:30:47,415  INFO UserLoginSignup:39 - 3.Ruby
+16:30:47,420  INFO UserLoginSignup:40 - 4.Go
+16:30:47,421  INFO UserLoginSignup:42 - Enter your Answer
+16:31:00,818  INFO UserLoginSignup:36 - Which company developed Java?	Id :1
+16:31:00,821  INFO UserLoginSignup:37 - 1.Microsoft
+16:31:00,824  INFO UserLoginSignup:38 - 2.Apple
+16:31:00,824  INFO UserLoginSignup:39 - 3.Sun Microsystems
+16:31:00,828  INFO UserLoginSignup:40 - 4.Google
+16:31:00,829  INFO UserLoginSignup:42 - Enter your Answer
+16:31:15,559  INFO UserLoginSignup:36 - Which gas do humans breathe in?	Id :1
+16:31:15,560  INFO UserLoginSignup:37 - 1.Oxygen
+16:31:15,560  INFO UserLoginSignup:38 - 2.Carbon Dioxide
+16:31:15,560  INFO UserLoginSignup:39 - 3.Nitrogen
+16:31:15,560  INFO UserLoginSignup:40 - 4.Hydrogen
+16:31:15,561  INFO UserLoginSignup:42 - Enter your Answer
+16:31:15,561  INFO UserLoginSignup:36 - Who invented the telephone?	Id :1
+16:31:15,561  INFO UserLoginSignup:37 - 1.Newton
+16:31:15,563  INFO UserLoginSignup:38 - 2.Edison
+16:31:15,563  INFO UserLoginSignup:39 - 3.Alexander Graham Bell
+16:31:15,564  INFO UserLoginSignup:40 - 4.Tesla
+16:31:15,564  INFO UserLoginSignup:42 - Enter your Answer
+16:31:33,225  INFO UserLoginSignup:48 - your score is : 2
+16:31:33,226  INFO UserLoginSignup:32 - 1. Update your details
+16:31:33,226  INFO UserLoginSignup:33 - 2. Delete your account
+16:31:33,227  INFO UserLoginSignup:34 - 3. View your details
+16:31:33,227  INFO UserLoginSignup:35 - 4. Take Quiz
+16:31:33,227  INFO UserLoginSignup:36 - 0. Logout 
+16:31:33,230  INFO UserLoginSignup:38 - Enter your choice
